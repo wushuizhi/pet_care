@@ -224,8 +224,9 @@ export default function Home() {
                 电话预约
               </a>
             </div>
-            <div className="map-panel" aria-label="泡泡爪爪门店局部地图示意图">
+            <div className="map-panel" aria-label="泡泡爪爪门店导航地图">
               <a
+                className="map-link"
                 href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA%E8%90%8C%E5%AE%A0%E8%A1%9788%E5%8F%B7102%E5%AE%A4"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -234,8 +235,32 @@ export default function Home() {
                 <img
                   className="map-image"
                   src="/assets/shop-map.png"
-                  alt="泡泡爪爪门店局部地图，标注萌宠街入口、停车场、社区公园和泡泡爪爪 102 室"
+                  alt="泡泡爪爪门店立体导航地图，标注萌宠街入口、停车场、社区公园、步行路线和泡泡爪爪 102 室"
                 />
+                <span className="nav-layer" aria-hidden="true">
+                  <svg className="nav-route" viewBox="0 0 1600 900" focusable="false">
+                    <path
+                      className="route-shadow"
+                      d="M250 168 C365 236 492 302 636 322 C724 334 774 310 822 264 C875 214 942 216 989 270 C1040 330 997 405 915 432 C816 466 710 438 622 498 C534 558 519 666 588 752"
+                    />
+                    <path
+                      className="route-main"
+                      d="M250 168 C365 236 492 302 636 322 C724 334 774 310 822 264 C875 214 942 216 989 270 C1040 330 997 405 915 432 C816 466 710 438 622 498 C534 558 519 666 588 752"
+                    />
+                    <path
+                      className="route-dots"
+                      d="M250 168 C365 236 492 302 636 322 C724 334 774 310 822 264 C875 214 942 216 989 270 C1040 330 997 405 915 432 C816 466 710 438 622 498 C534 558 519 666 588 752"
+                    />
+                  </svg>
+                  <span className="map-badge start">萌宠街入口</span>
+                  <span className="map-badge time">
+                    步行约 3 分钟
+                    <small>沿蓝色路线到店</small>
+                  </span>
+                  <span className="map-pulse start" />
+                  <span className="map-pulse shop" />
+                  <span className="map-pulse parking" />
+                </span>
               </a>
             </div>
           </div>
